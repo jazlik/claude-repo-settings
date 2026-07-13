@@ -1,0 +1,25 @@
+# Ignore everything by default (deny-by-default: new auto-generated
+# folders stay out of the repo automatically).
+*
+
+# Allow only the config/assets we author.
+!.gitignore
+!CLAUDE.md
+!claude_code_files_structure.md
+!settings.json
+!skills/
+!skills/**
+
+# Add these when you create them:
+!agents/
+!agents/**
+!rules/
+!rules/**
+!commands/
+!commands/**
+!hooks/
+!hooks/**
+
+# macOS junk — must come LAST so it overrides the allow rules above
+# (gitignore is last-match-wins).
+**/.DS_Store
