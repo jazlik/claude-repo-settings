@@ -1,5 +1,18 @@
 {
   "theme": "light",
   "model": "sonnet",
-  "effortLevel": "high"
+  "effortLevel": "high",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo \"{\\\"hookSpecificOutput\\\":{\\\"hookEventName\\\":\\\"SessionStart\\\",\\\"additionalContext\\\":\\\"Before your first substantive reply this session, present the working-mode menu: **Deliver** (default — just do the task efficiently per standing CLAUDE.md guidance), **Teacher** (/teacher-mode — attempt-first tutoring during the work), **Learn** (/learn-mode — build first, then walk through it after). Let the user pick or proceed. If their first message is already a concrete task, show the menu briefly, then default to Deliver and continue unless they explicitly choose Teacher or Learn.\\\"}}\""
+          }
+        ]
+      }
+    ]
+  }
 }
