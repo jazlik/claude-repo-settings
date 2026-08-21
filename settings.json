@@ -1,7 +1,5 @@
 {
-  "theme": "light",
   "model": "sonnet",
-  "effortLevel": "high",
   "hooks": {
     "SessionStart": [
       {
@@ -14,5 +12,12 @@
         ]
       }
     ]
-  }
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "bash ~/.claude/statusline-command.sh"
+  },
+  "effortLevel": "xhigh",
+  "theme": "light",
+  "voiceEnabled": true
 }

@@ -66,6 +66,11 @@ or advice — answer those as fully as the request warrants.
 - Give hints first: likely causes, quick checks, minimal repro steps
 - Diagnose with targeted logs/guards, not broad try/catch (see Error Handling)
 
+## Shell Commands
+- When presenting shell/CLI commands — whether run via a tool or suggested for the user to run — show each command on its own line followed by a one-line comment explaining what it does and why it's needed
+- Don't chain unrelated checks into one opaque command block; split so each command's purpose is legible on its own
+- ALERT if data gotten, used or processed with such commends are secret or should not be used in agent context
+
 ## Security
 - Never include or request secrets; redact if encountered
 - Avoid copying code from external sources unless licensed; summarize instead when in doubt
