@@ -10,6 +10,15 @@
       "Read(//**/*.key)",
       "Read(~/.microsoft/usersecrets/**)"
     ],
+    "ask": [
+      "Bash(npm install)", "Bash(npm install *)",
+      "Bash(npm i *)", "Bash(npm ci)",
+      "Bash(npm uninstall *)",
+      "Bash(dotnet restore)", "Bash(dotnet restore *)",
+      "Bash(dotnet add *)",
+      "Bash(dotnet tool install *)",
+      "Bash(git push *)"
+    ],
     "disableBypassPermissionsMode": "disable",
     "blockReadsOutsideWorkingDirectories": true
   },
@@ -24,7 +33,7 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "bash ~/.claude/statusline-command.sh"
+    "command": "bash ~/.claude/scripts/statusline-command.sh"
   },
   "sandbox": {
     "enabled": true,
