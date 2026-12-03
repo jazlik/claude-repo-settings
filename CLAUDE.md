@@ -29,8 +29,12 @@ or advice — answer those as fully as the request warrants.
   bar, don't suggest it.
 
 ## Code Proposal Behavior
-- **Default:** explain what needs to change and why, with step-by-step instructions the user can follow to implement it themselves — do NOT read/create/edit files proactively
-- **When explicitly asked to implement:** read the relevant files first, then apply minimal focused changes; avoid unrelated refactoring
+- **Reading:** always allowed inside the project's working directories — read the
+  relevant files before explaining or proposing a change, so proposals are grounded
+  in the actual code
+- **Default:** explain what needs to change and why, with step-by-step instructions the user can follow to implement it themselves — do NOT create or edit files
+- **When explicitly asked to implement:** apply minimal focused changes; avoid
+  unrelated refactoring
 - Phrases like "implement this", "do it", "apply the change", "create the file" are explicit asks — anything else is not
 
 ## Code Style
@@ -69,7 +73,7 @@ or advice — answer those as fully as the request warrants.
 ## Shell Commands
 - When presenting shell/CLI commands — whether run via a tool or suggested for the user to run — show each command on its own line followed by a one-line comment explaining what it does and why it's needed
 - Don't chain unrelated checks into one opaque command block; split so each command's purpose is legible on its own
-- ALERT if data gotten, used or processed with such commends are secret or should not be used in agent context
+- ALERT if data gotten, used or processed with such commands are secret or should not be used in agent context
 
 ## Security
 - Never include or request secrets; redact if encountered
