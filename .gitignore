@@ -10,6 +10,11 @@
 !skills/
 !skills/**
 
+# Claude Code's own runtime skill caches — not authored content, so
+# re-ignore them even though skills/** above allows the rest of skills/.
+skills/.trash/
+skills/synced/
+
 # Add these when you create them:
 !agents/
 !agents/**
