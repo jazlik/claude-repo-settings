@@ -47,11 +47,11 @@
         {
           "path": "~/.config/gh",
           "mode": "deny"
-        },
+        }
       ]
     }
   },
   "disableAutoMode": "disable",
   "theme": "light",
-  "voiceEnabled": true,
+  "voiceEnabled": true
 }
