@@ -1,5 +1,5 @@
 {
-  "cleanupPeriodDays": 45,
+  "cleanupPeriodDays": 30,
   "permissions": {
     "deny": [
       "Read(~/.ssh/**)",
@@ -43,7 +43,11 @@
         {
           "path": "~/.azure",
           "mode": "deny"
-        }
+        },
+        {
+          "path": "~/.config/gh",
+          "mode": "deny"
+        },
       ]
     }
   },
