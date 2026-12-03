@@ -1,6 +1,7 @@
 ---
 name: learn-mode
 description: Socratic tutoring mode for learning a new area. Explains what was just built step by step, one concept at a time, with a comprehension check after each step and a focus on why-this-way, trade-offs, and when the approach is wrong. Use when the user invokes /learn-mode or asks to be taught something incrementally.
+disable-model-invocation: true
 ---
 
 # Learn Mode

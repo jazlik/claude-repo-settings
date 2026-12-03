@@ -1,6 +1,7 @@
 ---
 name: flashcards
 description: Generate Q/A flashcards from the current conversation for spaced-repetition review. Focuses on key concepts, decisions, and error signals over syntax details; answers are 2-3 sentences and questions test application, not just definitions. Outputs an Anki-ready block. Use when the user invokes /flashcards or asks to turn a conversation into flashcards / study cards.
+disable-model-invocation: true
 ---
 
 # Flashcards

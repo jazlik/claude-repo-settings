@@ -1,6 +1,7 @@
 ---
 name: deliver
 description: Exit any active learning mode (teacher-mode or learn-mode) and resume default delivery behavior — just do the task efficiently per the user's standing CLAUDE.md guidance. Use when the user invokes /deliver or asks to switch to delivery / stop tutoring / just ship it.
+disable-model-invocation: true
 ---
 
 # Deliver

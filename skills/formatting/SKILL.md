@@ -1,3 +1,8 @@
+---
+name: formatting
+description: Detect the project stack and set up code formatters (CSharpier for ASP.NET Core / C#, Prettier + eslint-config-prettier for React + TypeScript Vite), configuring only what is missing. Use when starting a new project or when the user asks to set up formatting or format-on-save.
+---
+
 # Formatting Setup Skill
 
 Sets up code formatters for a new project based on its stack. Run this once at the start of a project.

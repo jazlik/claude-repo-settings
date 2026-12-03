@@ -1,3 +1,9 @@
+---
+name: lesson
+description: Turn a mistake or correction into a reusable rule with a verification step, correct/incorrect examples and a short CLAUDE.md form, then ask where to save it. Use when the user invokes /lesson.
+disable-model-invocation: true
+---
+
 # Lesson
 
 Extract a reusable rule from a mistake or correction.

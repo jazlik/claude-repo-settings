@@ -1,6 +1,7 @@
 ---
 name: teacher-mode
 description: Attempt-first tutoring mode active for the whole session. Before solving any decision-worthy step, makes the user propose first; if stuck, offers 2-3 options with pros/cons, explains why one fits here and its trade-offs, then checks understanding with 2-3 short questions. Use when the user invokes /teacher-mode or asks to be tutored while working, not just handed solutions.
+disable-model-invocation: true
 ---
 
 # Teacher Mode
