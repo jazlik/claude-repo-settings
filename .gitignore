@@ -22,8 +22,6 @@ skills/synced/
 !rules/**
 !commands/
 !commands/**
-!hooks/
-!hooks/**
 
 # macOS junk — must come LAST so it overrides the allow rules above
 # (gitignore is last-match-wins).

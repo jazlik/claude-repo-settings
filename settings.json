@@ -50,9 +50,4 @@
   "disableAutoMode": "disable",
   "theme": "light",
   "voiceEnabled": true,
-  "modelSettings": {
-    "claude-sonnet-5": {
-      "effortLevel": "high"
-    }
-  }
 }
