@@ -11,10 +11,13 @@
       "Read(~/.microsoft/usersecrets/**)"
     ],
     "ask": [
-      "Bash(npm install)", "Bash(npm install *)",
-      "Bash(npm i *)", "Bash(npm ci)",
+      "Bash(npm install)",
+      "Bash(npm install *)",
+      "Bash(npm i *)",
+      "Bash(npm ci)",
       "Bash(npm uninstall *)",
-      "Bash(dotnet restore)", "Bash(dotnet restore *)",
+      "Bash(dotnet restore)",
+      "Bash(dotnet restore *)",
       "Bash(dotnet add *)",
       "Bash(dotnet tool install *)",
       "Bash(git push *)"
@@ -22,14 +25,19 @@
     "disableBypassPermissionsMode": "disable",
     "blockReadsOutsideWorkingDirectories": true
   },
-  "model": "sonnet",
+  "model": "opus",
   "hooks": {
     "SessionStart": [
-    {
-      "matcher": "startup",
-      "hooks": [{ "type": "command", "command": "bash ~/.claude/hooks/session-start.sh" }]
-    }
-  ]
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/session-start.sh"
+          }
+        ]
+      }
+    ]
   },
   "statusLine": {
     "type": "command",
