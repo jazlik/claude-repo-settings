@@ -9,6 +9,8 @@
 !settings.json
 !skills/
 !skills/**
+skills/.trash/
+skills/synced/
 
 # Add these when you create them:
 !agents/
