@@ -9,6 +9,8 @@
 !settings.json
 !skills/
 !skills/**
+skills/.trash/
+skills/synced/
 
 # Claude Code's own runtime skill caches — not authored content, so
 # re-ignore them even though skills/** above allows the rest of skills/.
